@@ -34,7 +34,7 @@
         "sass": "1.108.2",
         "sortablejs": "1.15.7",
         "vinyl-buffer": "1.0.1",
-        "yargs": "18.2.0"
+        "yargs": "18.2.1"
     },
     "engines": {
         "node": ">=8"
